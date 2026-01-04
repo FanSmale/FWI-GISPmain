@@ -1,4 +1,4 @@
-# FWI-GISP:Full Waveform Inversion with Geometric-Invariant and Structure-Preserving Representations
+# Fidelity-Enhanced Neural Network for Geometric-Invariant and Structure-Preserving Seismic Inversion
 
 ## Folder： (root directory)
 ### param_config.py
