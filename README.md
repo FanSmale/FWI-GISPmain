@@ -1,4 +1,4 @@
-# Fidelity-Enhanced Neural Network for Geometric-Invariant and Structure-Preserving Seismic Inversion
+# Fidelity-Enhanced Neural Network for Geometry-Informed and Structure-Preserving Seismic Inversion
 
 ## Folder： (root directory)
 ### param_config.py
